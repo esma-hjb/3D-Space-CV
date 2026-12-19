@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 717fc34b2902c7b49ac3775346135c26, type: 3}
+  m_Name: myCV
+  m_EditorClassIdentifier: Assembly-CSharp::CVData
+  fullName: "Esma \u015Fahin haj\u0131baba"
+  jobTitle: "Unity / WebGL Geli\u015Ftirici"
+  sections:
+  - buttonTitle: mentor
+    description: "B\xD6TE topplu\u011Fu\u011Fu yeni d\xF6nem kurucusu ve y\xF6neticisi\n---------------------------------------------\nT\xDCB\u0130TAK \n4004 projesinde rehber\nkonu-okul d\u0131\u015F\u0131 ortamlarda matamatiksel d\xFC\u015F\xFCnme ve problem \xE7\xF6zme\n"
+    photo: {fileID: 0}
+    custom3DModel: {fileID: 5563718546630803285, guid: efffac778a795dd4b84c8a64340e4796, type: 3}
+    fallbackColor: {r: 0, g: 0, b: 0, a: 0}
+  - buttonTitle: abaut me
+    description: "Esma \u015Eahin Haj\u0131baba  2023Te liseden mezun olur olmaz Marmara \xDCniversitesi -KImya \xD6\u011Fretmenli\u011Fine yerle\u015Fti \n*******************************\n2 y\u0131ll\u0131k bir ser\xFCvenin ard\u0131ndan BUrsa Uluda\u011F \xFCniversitesi B\xD6TE b\xF6l\xFCm\xFCne yatay ge\xE7i\u015Fle yerle\u015Fti\n***************************************\n\naktif olarak siber g\xFCvenlikle kendini geli\u015Ftirmekte ve siber vatanda haftal\u0131k g\xF6revelerini tamamlamaktad\u0131r.\n\n********************************************************************************\n\nkalan vaktini \u015Fiir ve edebiyatla ilgilenmektedir.\n\n\n"
+    photo: {fileID: 0}
+    custom3DModel: {fileID: 4816498681073889678, guid: 5322c7c7e6e717147b3e072237e7cc37, type: 3}
+    fallbackColor: {r: 0, g: 0, b: 0, a: 0}
+  - buttonTitle: education
+    description: "Marmara \xFCniveristesi* k\u0131mya \xF6\u011Fretmenli\u011Fi\n**************************************\nBursa Uluda\u011F \xDCniversitesi-B\xD6TE\n---------------------------------------------\n\nS\u0130BER VATAN"
+    photo: {fileID: 0}
+    custom3DModel: {fileID: 7068494376639086576, guid: 7fc33c664f37f734a8d978f26bba667c, type: 3}
+    fallbackColor: {r: 0, g: 0, b: 0, a: 0}
+  - buttonTitle: projeler-sertifika
+    description: "\xE7ip tasarlama projesinde -byTxD teknofest takk\u0131m \xFCyesi\n---------------------------------------------\nsite tasar\u0131m\u0131\ni\u015Fletim sistemi\ntarnsit planner \ngit-\nhttps://github.com/esma-hjb\n---------------------------------------------\nsertifikalar\n-\u0130HA dron tasar\u0131m\u0131 (t3 vakf\u0131) \n-temel siber g\xFCvenlik 101\n\nlinkledin-https://www.linkedin.com/in/esma-%C5%9Fahin-haj%C4%B1baba-0b0161353/\n"
+    photo: {fileID: 0}
+    custom3DModel: {fileID: 7520308883070490019, guid: 4c8e13c736afc2a47a102d7269f32792, type: 3}
+    fallbackColor: {r: 0, g: 0, b: 0, a: 0}
